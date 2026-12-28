@@ -11,4 +11,4 @@ Je crée des sites et applications web, principalement avec PHP et Laravel.
 - [Projet 2](LIEN) : description courte
 
 ## 📫 Contact
-[Portfolio](LIEN) · [Email](mailto: jeanbaptisteroodson7@gmail.com)
+[Portfolio](LIEN) · [Email](mailto: jeanbaptisteroodson7@gmail.com) 
