@@ -1,16 +1,14 @@
-## Hi there 👋
+# Salut, moi c'est SONLYDEV 👋
+**Développeur web & designer**
 
-<!--
-**jeanbaptisteroodson7-prog/jeanbaptisteroodson7-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Je crée des sites et applications web, principalement avec PHP et Laravel.
 
-Here are some ideas to get you started:
+## 🛠️ Technologies
+![Skills](https://skillicons.dev/icons?i=java,php,laravel,html,css)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Mes projets
+- [Portfolio SonlyDev](LIEN) : mes réalisations
+- [Projet 2](LIEN) : description courte
+
+## 📫 Contact
+[Portfolio](LIEN) · [Email](mailto: jeanbaptisteroodson7@gmail.com)
